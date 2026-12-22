@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Opportunity Radar · 全球关键词商机雷达</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%234da3ff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%234da3ff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/>
+          <circle cx="16" cy="16" r="8" fill="none" stroke="currentColor" stroke-width="2" opacity=".6"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+          <path d="M16 16 L27 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div>
+        <h1>Opportunity Radar</h1>
+        <p class="tagline">基于「AI 教我做出海」第 46 期四门模型 · 全球关键词商机雷达</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="btn-rules" class="btn ghost">⚙ 调整规则</button>
+      <button id="btn-export" class="btn ghost">⇩ 导出 JSON</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- KPI -->
+    <section class="kpis" id="kpis"></section>
+
+    <!-- 案例对照 -->
+    <section class="card case" id="case-card"></section>
+
+    <!-- 世界地图 + 地区拆解 -->
+    <section class="grid-2">
+      <div class="card map-card">
+        <div class="card-head">
+          <h2>全球搜索量热力地图</h2>
+          <div class="legend-row">
+            <span class="legend-label">流量单价指数</span>
+            <span class="legend-scale">
+              <i style="background:#1d2c4a"></i><i style="background:#2b4f86"></i>
+              <i style="background:#2e8bb0"></i><i style="background:#2fae9c"></i>
+              <i style="background:#35d19a"></i>
+            </span>
+            <span class="hint">颜色越深 = 该市场流量越值钱</span>
+          </div>
+        </div>
+        <div id="map" class="map-wrap"></div>
+        <div class="map-foot">
+          <span id="map-mode" class="pill">当前关键词的地区分布</span>
+          <span id="map-note" class="hint">颜色深浅 = 流量单价指数(CPP)· 大小 = 搜索量</span>
+        </div>
+      </div>
+
+      <div class="card region-card">
+        <div class="card-head">
+          <h2 id="focus-title">地区拆解</h2>
+          <button id="btn-clear-focus" class="btn tiny hidden">看全部</button>
+        </div>
+        <div id="region-bars"></div>
+      </div>
+    </section>
+
+    <!-- 散点图 + 四门雷达 -->
+    <section class="grid-2">
+      <div class="card scatter-card">
+        <div class="card-head">
+          <h2>商机散点图：搜索量 × 流量单价</h2>
+          <span class="hint">气泡大小 = CPC ｜ 颜色 = 结论状态</span>
+        </div>
+        <div id="scatter" class="chart-wrap"></div>
+      </div>
+
+      <div class="card radar-card">
+        <div class="card-head">
+          <h2 id="radar-title">四门体检</h2>
+          <span class="hint">点击散点图或下方列表切换</span>
+        </div>
+        <div id="radar" class="chart-wrap"></div>
+        <div id="radar-verdict" class="verdict"></div>
+      </div>
+    </section>
+
+    <!-- 列表 -->
+    <section class="card table-card">
+      <div class="card-head">
+        <h2>关键词候选池</h2>
+        <div class="filter-row" id="filters"></div>
+      </div>
+      <div class="table-scroll">
+        <table id="kw-table">
+          <thead>
+            <tr>
+              <th data-key="term">关键词</th>
+              <th data-key="score">综合分</th>
+              <th data-key="volume">搜索量</th>
+              <th data-key="cpc">CPC</th>
+              <th data-key="weightedCpp">加权单价</th>
+              <th data-key="kd">KD</th>
+              <th>意图</th>
+              <th data-key="gatesPassed">四门</th>
+              <th>结论</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 详情抽屉 -->
+    <section class="card detail-card" id="detail-card">
+      <div class="card-head">
+        <h2 id="detail-title">关键词详情</h2>
+        <button id="btn-detail-close" class="btn tiny ghost">收起</button>
+      </div>
+      <div id="detail"></div>
+    </section>
+
+    <footer class="footer">
+      <p id="footer-sources"></p>
+      <p class="hint">数据与规则可在 GitHub 仓库内复现：<code>python3 scripts/fetch_worldbank.py</code> → <code>node scripts/build_dataset.mjs</code> → <code>npm run serve</code></p>
+    </footer>
+  </main>
+
+  <!-- 规则弹窗 -->
+  <div class="modal hidden" id="rules-modal">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3>四门筛选规则</h3>
+        <button id="btn-rules-close" class="btn tiny ghost">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="hint">规则直接来自「AI 教我做出海」第 46 期。调参数后，页面结论会实时重算。</p>
+        <label>门1 · 最小月搜索量 <output id="out-min-volume"></output>
+          <input type="range" id="rule-min-volume" min="0" max="5000" step="100" />
+        </label>
+        <label>门2 · 最小 CPC ($) <output id="out-min-cpc"></output>
+          <input type="range" id="rule-min-cpc" min="0" max="5" step="0.1" />
+        </label>
+        <label>门3 · 高价区占比门槛 (%) <output id="out-core"></output>
+          <input type="range" id="rule-core" min="10" max="80" step="5" />
+        </label>
+        <label>门4 · 专门站占比门槛 (%) <output id="out-ded"></output>
+          <input type="range" id="rule-ded" min="10" max="80" step="10" />
+        </label>
+        <hr />
+        <p class="hint">门3 的“高价区”定义：CPP 指数 ≥ <b id="out-highcpp"></b>（美国 54、德国 48、英国约 46、印度 6.5）。</p>
+        <button id="btn-rules-reset" class="btn">恢复默认</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="tooltip hidden" id="tooltip"></div>
+
+  <script src="vendor/d3.min.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
+  <script src="src/state.js"></script>
+  <script src="src/app.js"></script>
+  <script src="src/render-kpi.js"></script>
+  <script src="src/render-map.js"></script>
+  <script src="src/render-region.js"></script>
+  <script src="src/render-scatter.js"></script>
+  <script src="src/render-radar.js"></script>
+  <script src="src/render-table.js"></script>
+  <script src="src/actions.js"></script>
+  <script src="src/rules-ui.js"></script>
+</body>
+</html>

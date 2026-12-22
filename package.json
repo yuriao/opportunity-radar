@@ -1,0 +1,17 @@
+{
+  "name": "opportunity-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "全球关键词商机可视化平台 —— 基于「AI 教我做出海」第 46 期四门筛选模型",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 4173 -d web",
+    "build": "node scripts/build_dataset.mjs",
+    "screening": "node scripts/run-screening.mjs",
+    "fetch:economies": "python3 scripts/fetch_worldbank.py",
+    "vendor": "node scripts/vendor.mjs",
+    "refresh": "npm run fetch:economies && npm run build"
+  },
+  "keywords": ["seo", "keyword-research", "opportunity", "visualization", "ai-overseas"],
+  "license": "MIT"
+}

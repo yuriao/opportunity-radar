@@ -1,0 +1,848 @@
+{
+  "generatedAt": "2026-12-22",
+  "source": "World Bank API, NY.GDP.PCAP.PP.CD (GDP per capita, PPP, current international $), 2023 或最近可得年份",
+  "method": "cpp = max(0.5, 100 × gdpPppPc / max(gdpPppPc))；用于近似“流量单价指数”，非 Semrush 官方 CPC。",
+  "count": 84,
+  "economies": [
+    {
+      "iso": "LU",
+      "zh": "卢森堡",
+      "en": "Luxembourg",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 152596.0,
+      "cpp": 100.0,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "SG",
+      "zh": "新加坡",
+      "en": "Singapore",
+      "tier": "T1",
+      "region": "东南亚",
+      "gdpPppPc": 144728.0,
+      "cpp": 94.8,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "IE",
+      "zh": "爱尔兰",
+      "en": "Ireland",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 139138.0,
+      "cpp": 91.2,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "QA",
+      "zh": "卡塔尔",
+      "en": "Qatar",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 113251.0,
+      "cpp": 74.2,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "NO",
+      "zh": "挪威",
+      "en": "Norway",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 107768.0,
+      "cpp": 70.6,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "CH",
+      "zh": "瑞士",
+      "en": "Switzerland",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 93940.0,
+      "cpp": 61.6,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "US",
+      "zh": "美国",
+      "en": "United States",
+      "tier": "T1",
+      "region": "北美",
+      "gdpPppPc": 82587.0,
+      "cpp": 54.1,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "IS",
+      "zh": "冰岛",
+      "en": "Iceland",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 82146.0,
+      "cpp": 53.8,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "NL",
+      "zh": "荷兰",
+      "en": "Netherlands",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 80392.0,
+      "cpp": 52.7,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "DK",
+      "zh": "丹麦",
+      "en": "Denmark",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 78554.0,
+      "cpp": 51.5,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "AE",
+      "zh": "阿联酋",
+      "en": "United Arab Emirates",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 78020.0,
+      "cpp": 51.1,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "DE",
+      "zh": "德国",
+      "en": "Germany",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 72872.0,
+      "cpp": 47.8,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "BE",
+      "zh": "比利时",
+      "en": "Belgium",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 72630.0,
+      "cpp": 47.6,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "AU",
+      "zh": "澳大利亚",
+      "en": "Australia",
+      "tier": "T1",
+      "region": "大洋洲",
+      "gdpPppPc": 72448.0,
+      "cpp": 47.5,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "AT",
+      "zh": "奥地利",
+      "en": "Austria",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 72287.0,
+      "cpp": 47.4,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "HK",
+      "zh": "中国香港",
+      "en": "Hong Kong SAR, China",
+      "tier": "T1",
+      "region": "东亚",
+      "gdpPppPc": 71519.0,
+      "cpp": 46.9,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "SA",
+      "zh": "沙特阿拉伯",
+      "en": "Saudi Arabia",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 71624.0,
+      "cpp": 46.9,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "SE",
+      "zh": "瑞典",
+      "en": "Sweden",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 68458.0,
+      "cpp": 44.9,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "MT",
+      "zh": "马耳他",
+      "en": "Malta",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 67125.0,
+      "cpp": 44.0,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "CA",
+      "zh": "加拿大",
+      "en": "Canada",
+      "tier": "T1",
+      "region": "北美",
+      "gdpPppPc": 64962.0,
+      "cpp": 42.6,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "FI",
+      "zh": "芬兰",
+      "en": "Finland",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 63404.0,
+      "cpp": 41.6,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "BH",
+      "zh": "巴林",
+      "en": "Bahrain",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 61668.0,
+      "cpp": 40.4,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "CY",
+      "zh": "塞浦路斯",
+      "en": "Cyprus",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 61176.0,
+      "cpp": 40.1,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "GB",
+      "zh": "英国",
+      "en": "United Kingdom",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 61102.0,
+      "cpp": 40.0,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "FR",
+      "zh": "法国",
+      "en": "France",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 60923.0,
+      "cpp": 39.9,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "IT",
+      "zh": "意大利",
+      "en": "Italy",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 60322.0,
+      "cpp": 39.5,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "KR",
+      "zh": "韩国",
+      "en": "Korea, Rep.",
+      "tier": "T1",
+      "region": "东亚",
+      "gdpPppPc": 57403.0,
+      "cpp": 37.6,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "SI",
+      "zh": "斯洛文尼亚",
+      "en": "Slovenia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 56211.0,
+      "cpp": 36.8,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "CZ",
+      "zh": "捷克",
+      "en": "Czechia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 56062.0,
+      "cpp": 36.7,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "ES",
+      "zh": "西班牙",
+      "en": "Spain",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 55606.0,
+      "cpp": 36.4,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "IL",
+      "zh": "以色列",
+      "en": "Israel",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 55301.0,
+      "cpp": 36.2,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "NZ",
+      "zh": "新西兰",
+      "en": "New Zealand",
+      "tier": "T1",
+      "region": "大洋洲",
+      "gdpPppPc": 54950.0,
+      "cpp": 36.0,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "LT",
+      "zh": "立陶宛",
+      "en": "Lithuania",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 53587.0,
+      "cpp": 35.1,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "KW",
+      "zh": "科威特",
+      "en": "Kuwait",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 53083.0,
+      "cpp": 34.8,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "JP",
+      "zh": "日本",
+      "en": "Japan",
+      "tier": "T1",
+      "region": "东亚",
+      "gdpPppPc": 52726.0,
+      "cpp": 34.6,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "EE",
+      "zh": "爱沙尼亚",
+      "en": "Estonia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 48599.0,
+      "cpp": 31.8,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "PL",
+      "zh": "波兰",
+      "en": "Poland",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 48473.0,
+      "cpp": 31.8,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "HR",
+      "zh": "克罗地亚",
+      "en": "Croatia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 48154.0,
+      "cpp": 31.6,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "PT",
+      "zh": "葡萄牙",
+      "en": "Portugal",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 47601.0,
+      "cpp": 31.2,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "SK",
+      "zh": "斯洛伐克",
+      "en": "Slovak Republic",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 45865.0,
+      "cpp": 30.1,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "RO",
+      "zh": "罗马尼亚",
+      "en": "Romania",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 45900.0,
+      "cpp": 30.1,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "RU",
+      "zh": "俄罗斯",
+      "en": "Russian Federation",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 44299.0,
+      "cpp": 29.0,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "HU",
+      "zh": "匈牙利",
+      "en": "Hungary",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 44052.0,
+      "cpp": 28.9,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "TR",
+      "zh": "土耳其",
+      "en": "Turkiye",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 43196.0,
+      "cpp": 28.3,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "GR",
+      "zh": "希腊",
+      "en": "Greece",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 42690.0,
+      "cpp": 28.0,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "LV",
+      "zh": "拉脱维亚",
+      "en": "Latvia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 42615.0,
+      "cpp": 27.9,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "OM",
+      "zh": "阿曼",
+      "en": "Oman",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 41980.0,
+      "cpp": 27.5,
+      "tierLabel": "高净值"
+    },
+    {
+      "iso": "PA",
+      "zh": "巴拿马",
+      "en": "Panama",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 39848.0,
+      "cpp": 26.1,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "BG",
+      "zh": "保加利亚",
+      "en": "Bulgaria",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 36429.0,
+      "cpp": 23.9,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "MY",
+      "zh": "马来西亚",
+      "en": "Malaysia",
+      "tier": "T2",
+      "region": "东南亚",
+      "gdpPppPc": 36512.0,
+      "cpp": 23.9,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "UY",
+      "zh": "乌拉圭",
+      "en": "Uruguay",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 34546.0,
+      "cpp": 22.6,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "CL",
+      "zh": "智利",
+      "en": "Chile",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 33174.0,
+      "cpp": 21.7,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "BY",
+      "zh": "白俄罗斯",
+      "en": "Belarus",
+      "tier": "T3",
+      "region": "欧洲",
+      "gdpPppPc": 30860.0,
+      "cpp": 20.2,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "AR",
+      "zh": "阿根廷",
+      "en": "Argentina",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 30248.0,
+      "cpp": 19.8,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "RS",
+      "zh": "塞尔维亚",
+      "en": "Serbia",
+      "tier": "T3",
+      "region": "欧洲",
+      "gdpPppPc": 29779.0,
+      "cpp": 19.5,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "CR",
+      "zh": "哥斯达黎加",
+      "en": "Costa Rica",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 29248.0,
+      "cpp": 19.2,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "MX",
+      "zh": "墨西哥",
+      "en": "Mexico",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 25192.0,
+      "cpp": 16.5,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "CN",
+      "zh": "中国大陆",
+      "en": "China",
+      "tier": "T2",
+      "region": "东亚",
+      "gdpPppPc": 25200.0,
+      "cpp": 16.5,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "TH",
+      "zh": "泰国",
+      "en": "Thailand",
+      "tier": "T2",
+      "region": "东南亚",
+      "gdpPppPc": 23598.0,
+      "cpp": 15.5,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "BR",
+      "zh": "巴西",
+      "en": "Brazil",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 21193.0,
+      "cpp": 13.9,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "CO",
+      "zh": "哥伦比亚",
+      "en": "Colombia",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 21282.0,
+      "cpp": 13.9,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "EG",
+      "zh": "埃及",
+      "en": "Egypt, Arab Rep.",
+      "tier": "T2",
+      "region": "非洲",
+      "gdpPppPc": 18540.0,
+      "cpp": 12.1,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "UA",
+      "zh": "乌克兰",
+      "en": "Ukraine",
+      "tier": "T3",
+      "region": "欧洲",
+      "gdpPppPc": 17680.0,
+      "cpp": 11.6,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "PE",
+      "zh": "秘鲁",
+      "en": "Peru",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 17042.0,
+      "cpp": 11.2,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "ZA",
+      "zh": "南非",
+      "en": "South Africa",
+      "tier": "T2",
+      "region": "非洲",
+      "gdpPppPc": 15857.0,
+      "cpp": 10.4,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "ID",
+      "zh": "印度尼西亚",
+      "en": "Indonesia",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 15428.0,
+      "cpp": 10.1,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "VN",
+      "zh": "越南",
+      "en": "Viet Nam",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 15034.0,
+      "cpp": 9.9,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "LK",
+      "zh": "斯里兰卡",
+      "en": "Sri Lanka",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 14512.0,
+      "cpp": 9.5,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "NA",
+      "zh": "纳米比亚",
+      "en": "Namibia",
+      "tier": "T2",
+      "region": "非洲",
+      "gdpPppPc": 11248.0,
+      "cpp": 7.4,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "PH",
+      "zh": "菲律宾",
+      "en": "Philippines",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 10995.0,
+      "cpp": 7.2,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "MA",
+      "zh": "摩洛哥",
+      "en": "Morocco",
+      "tier": "T2",
+      "region": "非洲",
+      "gdpPppPc": 9916.0,
+      "cpp": 6.5,
+      "tierLabel": "成长"
+    },
+    {
+      "iso": "IN",
+      "zh": "印度",
+      "en": "India",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 9886.0,
+      "cpp": 6.5,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "LA",
+      "zh": "老挝",
+      "en": "Lao PDR",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 9299.0,
+      "cpp": 6.1,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "BD",
+      "zh": "孟加拉国",
+      "en": "Bangladesh",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 9155.0,
+      "cpp": 6.0,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "NG",
+      "zh": "尼日利亚",
+      "en": "Nigeria",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 8712.0,
+      "cpp": 5.7,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "GH",
+      "zh": "加纳",
+      "en": "Ghana",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 7563.0,
+      "cpp": 5.0,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "KH",
+      "zh": "柬埔寨",
+      "en": "Cambodia",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 7437.0,
+      "cpp": 4.9,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "KE",
+      "zh": "肯尼亚",
+      "en": "Kenya",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 6322.0,
+      "cpp": 4.1,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "PK",
+      "zh": "巴基斯坦",
+      "en": "Pakistan",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 6022.0,
+      "cpp": 3.9,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "MM",
+      "zh": "缅甸",
+      "en": "Myanmar",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 5958.0,
+      "cpp": 3.9,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "NP",
+      "zh": "尼泊尔",
+      "en": "Nepal",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 5400.0,
+      "cpp": 3.5,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "TZ",
+      "zh": "坦桑尼亚",
+      "en": "Tanzania",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 4022.0,
+      "cpp": 2.6,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "ET",
+      "zh": "埃塞俄比亚",
+      "en": "Ethiopia",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 3063.0,
+      "cpp": 2.0,
+      "tierLabel": "走量"
+    },
+    {
+      "iso": "MZ",
+      "zh": "莫桑比克",
+      "en": "Mozambique",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 1680.0,
+      "cpp": 1.1,
+      "tierLabel": "走量"
+    }
+  ]
+}

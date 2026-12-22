@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-22",
+    "note": "公开关键词样本库（整理快照，可在 scripts 中替换为 Semrush / Ahrefs 导出）。",
+    "disclaimer": "volume/cpc/kd/regions 为演示用估算值；四条筛选标准来自「AI 教我做出海」第 46 期。"
+  },
+  "keywords": [
+    {
+      "id": "youtube-banner-size",
+      "term": "youtube banner size",
+      "category": "设计工具",
+      "volume": 14800,
+      "globalVolume": 128200,
+      "intent": "informational",
+      "cpc": 0.5,
+      "kd": 35,
+      "kdLabel": "可能",
+      "regions": [
+        {
+          "iso": "IN",
+          "volume": 60500
+        },
+        {
+          "iso": "US",
+          "volume": 14800
+        },
+        {
+          "iso": "BD",
+          "volume": 6600
+        },
+        {
+          "iso": "PK",
+          "volume": 5400
+        },
+        {
+          "iso": "PH",
+          "volume": 3600
+        },
+        {
+          "iso": "GB",
+          "volume": 3600
+        },
+        {
+          "iso": "OTHER",
+          "volume": 33700
+        }
+      ],
+      "serp": [
+        {
+          "site": "pi7.org",
+          "type": "工具页",
+          "dedicated": true
+        },
+        {
+          "site": "canva.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "adobe.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "youtube.com",
+          "type": "平台官方",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": false,
+      "notes": "原文示范词：搜索量过线，但 47% 在印度、信息意图 + CPC $0.50、SERP 只有大站内页。"
+    },
+    {
+      "id": "stl-converter-free",
+      "term": "stl converter free",
+      "category": "3D 打印",
+      "volume": 9600,
+      "globalVolume": 21400,
+      "intent": "transactional",
+      "cpc": 1.6,
+      "kd": 22,
+      "kdLabel": "简单",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 7400
+        },
+        {
+          "iso": "GB",
+          "volume": 1900
+        },
+        {
+          "iso": "CA",
+          "volume": 1500
+        },
+        {
+          "iso": "AU",
+          "volume": 1200
+        },
+        {
+          "iso": "DE",
+          "volume": 1100
+        },
+        {
+          "iso": "IN",
+          "volume": 2000
+        },
+        {
+          "iso": "OTHER",
+          "volume": 6300
+        }
+      ],
+      "serp": [
+        {
+          "site": "adobe.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "autodesk.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "makexyz.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "3dprint.com",
+          "type": "垂直站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "低成本转化工具：美国占 35%，KD 22，CPC $1.6，SEO + 免费增值订阅都成立。"
+    },
+    {
+      "id": "notion-habit-tracker-template",
+      "term": "notion habit tracker template",
+      "category": "效率模板",
+      "volume": 8800,
+      "globalVolume": 19600,
+      "intent": "transactional",
+      "cpc": 2.2,
+      "kd": 28,
+      "kdLabel": "简单",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 8500
+        },
+        {
+          "iso": "GB",
+          "volume": 2100
+        },
+        {
+          "iso": "CA",
+          "volume": 1500
+        },
+        {
+          "iso": "AU",
+          "volume": 1200
+        },
+        {
+          "iso": "DE",
+          "volume": 900
+        },
+        {
+          "iso": "IN",
+          "volume": 1400
+        },
+        {
+          "iso": "OTHER",
+          "volume": 4000
+        }
+      ],
+      "serp": [
+        {
+          "site": "notion.so",
+          "type": "平台官方",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "gumroad.com",
+          "type": "模板站",
+          "dedicated": true
+        },
+        {
+          "site": "etsy.com",
+          "type": "平台内页",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "高意图模板词：付费意愿强，可在 Gumroad/Etsy 直接卖模板，KD 低。"
+    },
+    {
+      "id": "pdf-to-word",
+      "term": "pdf to word",
+      "category": "文件工具",
+      "volume": 1100000,
+      "globalVolume": 3300000,
+      "intent": "transactional",
+      "cpc": 1.8,
+      "kd": 92,
+      "kdLabel": "非常难",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 330000
+        },
+        {
+          "iso": "GB",
+          "volume": 110000
+        },
+        {
+          "iso": "CA",
+          "volume": 66000
+        },
+        {
+          "iso": "AU",
+          "volume": 44000
+        },
+        {
+          "iso": "DE",
+          "volume": 77000
+        },
+        {
+          "iso": "FR",
+          "volume": 55000
+        },
+        {
+          "iso": "IN",
+          "volume": 660000
+        },
+        {
+          "iso": "OTHER",
+          "volume": 2000000
+        }
+      ],
+      "serp": [
+        {
+          "site": "adobe.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "smallpdf.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "ilovepdf.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "canva.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "pdf2go.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "巨型红海：KD 92，首页被巨头工具站占满，新站很难排上去。"
+    },
+    {
+      "id": "credit-score-chart",
+      "term": "credit score chart",
+      "category": "金融",
+      "volume": 35000,
+      "globalVolume": 52000,
+      "intent": "informational",
+      "cpc": 3.2,
+      "kd": 42,
+      "kdLabel": "可能",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 40000
+        },
+        {
+          "iso": "GB",
+          "volume": 4000
+        },
+        {
+          "iso": "CA",
+          "volume": 3000
+        },
+        {
+          "iso": "IN",
+          "volume": 2000
+        },
+        {
+          "iso": "OTHER",
+          "volume": 3000
+        }
+      ],
+      "serp": [
+        {
+          "site": "cibil.com",
+          "type": "官方/行业",
+          "dedicated": false
+        },
+        {
+          "site": "statista.com",
+          "type": "数据站",
+          "dedicated": false
+        },
+        {
+          "site": "hubspot.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "wikipedia.org",
+          "type": "百科",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "美国占 77%、CPC $3.2 的金融词；信息意图但商业价值高，可用交互式计算器切入。"
+    },
+    {
+      "id": "bmr-calculator",
+      "term": "bmr calculator",
+      "category": "健康工具",
+      "volume": 135000,
+      "globalVolume": 240000,
+      "intent": "transactional",
+      "cpc": 1.2,
+      "kd": 58,
+      "kdLabel": "困难",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 80000
+        },
+        {
+          "iso": "GB",
+          "volume": 20000
+        },
+        {
+          "iso": "CA",
+          "volume": 15000
+        },
+        {
+          "iso": "AU",
+          "volume": 12000
+        },
+        {
+          "iso": "DE",
+          "volume": 10000
+        },
+        {
+          "iso": "IN",
+          "volume": 23000
+        },
+        {
+          "iso": "OTHER",
+          "volume": 80000
+        }
+      ],
+      "serp": [
+        {
+          "site": "hubspot.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "mayoclinic.org",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "calculator.net",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "amazon.com",
+          "type": "平台内页",
+          "dedicated": false
+        },
+        {
+          "site": "omni-calculator.app",
+          "type": "垂直工具站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "量大、CPC 中等，但 KD 58 偏难；适合有内容积累的工具站长线做。"
+    },
+    {
+      "id": "resume-builder-free",
+      "term": "resume builder free",
+      "category": "求职",
+      "volume": 74000,
+      "globalVolume": 165000,
+      "intent": "commercial",
+      "cpc": 4.5,
+      "kd": 88,
+      "kdLabel": "非常难",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 90000
+        },
+        {
+          "iso": "GB",
+          "volume": 18000
+        },
+        {
+          "iso": "CA",
+          "volume": 12000
+        },
+        {
+          "iso": "AU",
+          "volume": 9000
+        },
+        {
+          "iso": "IN",
+          "volume": 20000
+        },
+        {
+          "iso": "OTHER",
+          "volume": 16000
+        }
+      ],
+      "serp": [
+        {
+          "site": "notion.so",
+          "type": "平台官方",
+          "dedicated": false
+        },
+        {
+          "site": "canva.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "zety.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "indeed.com",
+          "type": "平台内页",
+          "dedicated": false
+        },
+        {
+          "site": "resume.io",
+          "type": "垂直工具站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "意图与 CPC 都很高，但 KD 88、头部是垂直巨头，新站性价比低。"
+    },
+    {
+      "id": "e-bike-cargo-carrier",
+      "term": "e-bike cargo carrier",
+      "category": "户外选品",
+      "volume": 4200,
+      "globalVolume": 8600,
+      "intent": "transactional",
+      "cpc": 2.8,
+      "kd": 24,
+      "kdLabel": "简单",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 5200
+        },
+        {
+          "iso": "CA",
+          "volume": 1000
+        },
+        {
+          "iso": "GB",
+          "volume": 800
+        },
+        {
+          "iso": "DE",
+          "volume": 600
+        },
+        {
+          "iso": "OTHER",
+          "volume": 1000
+        }
+      ],
+      "serp": [
+        {
+          "site": "buyersproducts.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "radpowerbikes.com",
+          "type": "垂直品牌站",
+          "dedicated": true
+        },
+        {
+          "site": "ebikeshop.io",
+          "type": "垂直站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "小而美的利基：KD 24、CPC $2.8，美国占 60%，买家意图明确。"
+    },
+    {
+      "id": "indian-visa-photo-size",
+      "term": "indian visa photo size",
+      "category": "证件照",
+      "volume": 15500,
+      "globalVolume": 90000,
+      "intent": "informational",
+      "cpc": 0.25,
+      "kd": 18,
+      "kdLabel": "简单",
+      "regions": [
+        {
+          "iso": "IN",
+          "volume": 58000
+        },
+        {
+          "iso": "US",
+          "volume": 6500
+        },
+        {
+          "iso": "GB",
+          "volume": 3200
+        },
+        {
+          "iso": "PK",
+          "volume": 2500
+        },
+        {
+          "iso": "BD",
+          "volume": 2000
+        },
+        {
+          "iso": "OTHER",
+          "volume": 21400
+        }
+      ],
+      "serp": [
+        {
+          "site": "visafoto.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "wikipedia.org",
+          "type": "百科",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": false,
+      "notes": "典型低价区+低 CPC：流量大但单价极低，主要搜索在印度，变现困难。"
+    },
+    {
+      "id": "tax-refund-status",
+      "term": "tax refund status",
+      "category": "政务",
+      "volume": 180000,
+      "globalVolume": 260000,
+      "intent": "navigational",
+      "cpc": 1.5,
+      "kd": 70,
+      "kdLabel": "困难",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 180000
+        },
+        {
+          "iso": "GB",
+          "volume": 25000
+        },
+        {
+          "iso": "CA",
+          "volume": 15000
+        },
+        {
+          "iso": "AU",
+          "volume": 10000
+        },
+        {
+          "iso": "IN",
+          "volume": 12000
+        },
+        {
+          "iso": "OTHER",
+          "volume": 18000
+        }
+      ],
+      "serp": [
+        {
+          "site": "irs.gov",
+          "type": "官方",
+          "dedicated": true
+        },
+        {
+          "site": "sba.gov",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "thomsonreuters.com",
+          "type": "大站内页",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": false,
+      "notes": "导航意图指向官方渠道，用户只查进度，第三方站接不住转化。"
+    },
+    {
+      "id": "zodiac-compatibility",
+      "term": "zodiac compatibility",
+      "category": "娱乐内容",
+      "volume": 48000,
+      "globalVolume": 185000,
+      "intent": "informational",
+      "cpc": 0.18,
+      "kd": 46,
+      "kdLabel": "可能",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 32000
+        },
+        {
+          "iso": "GB",
+          "volume": 12000
+        },
+        {
+          "iso": "CA",
+          "volume": 9000
+        },
+        {
+          "iso": "AU",
+          "volume": 7000
+        },
+        {
+          "iso": "IN",
+          "volume": 45000
+        },
+        {
+          "iso": "PH",
+          "volume": 12000
+        },
+        {
+          "iso": "OTHER",
+          "volume": 68000
+        }
+      ],
+      "serp": [
+        {
+          "site": "co-star.com",
+          "type": "垂直站",
+          "dedicated": true
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "wikipedia.org",
+          "type": "百科",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": false,
+      "notes": "娱乐流量：量大、美国占比高，但 CPC $0.18，只能靠展示广告，靠量滚动。"
+    },
+    {
+      "id": "cursive-name-generator",
+      "term": "cursive name generator",
+      "category": "娱乐工具",
+      "volume": 6500,
+      "globalVolume": 14000,
+      "intent": "transactional",
+      "cpc": 0.9,
+      "kd": 12,
+      "kdLabel": "非常简单",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 6200
+        },
+        {
+          "iso": "GB",
+          "volume": 1400
+        },
+        {
+          "iso": "CA",
+          "volume": 1000
+        },
+        {
+          "iso": "AU",
+          "volume": 800
+        },
+        {
+          "iso": "IN",
+          "volume": 900
+        },
+        {
+          "iso": "OTHER",
+          "volume": 3700
+        }
+      ],
+      "serp": [
+        {
+          "site": "fontgen.io",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "pinterest.com",
+          "type": "平台内页",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "fontsaddict.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "蓝海小词：KD 12，美国占 44%，工具使用即付费，适合新站快速验证。"
+    }
+  ]
+}

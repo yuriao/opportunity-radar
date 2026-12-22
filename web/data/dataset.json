@@ -1,0 +1,3232 @@
+{
+  "meta": {
+    "title": "Opportunity Radar",
+    "subtitle": "基于「AI 教我做出海」第 46 期四门筛选模型 · 全球关键词商机可视化",
+    "generatedAt": "2026-12-22",
+    "rules": {
+      "minVolume": 1000,
+      "minCpc": 0.5,
+      "highCpp": 45,
+      "coreMarketShare": 0.3,
+      "dedicatedThreshold": 0.4,
+      "maxKdGuard": 70
+    },
+    "sources": [
+      {
+        "name": "关键词样本",
+        "file": "data/keywords.json",
+        "note": "公开关键词数据快照（可替换为 Semrush / Ahrefs 导出）"
+      },
+      {
+        "name": "经济体购买力",
+        "file": "data/economies.json",
+        "note": "World Bank API · GDP per capita, PPP (2023)"
+      }
+    ],
+    "methodology": "四门: ①搜索量≥1000 ②意图非信息/导航且CPC≥$0.5 ③高价区(CPP≥45)流量占比≥30% ④SERP专门站占比≥40%。四门全过=值得做，过3门=可观察，≤2门=不值得做。0-100 综合分为本次可视化自创排序指标。",
+    "caseStudy": {
+      "keyword": "youtube banner size",
+      "source": "「AI 教我做出海」第 46 期 · 旺旺",
+      "conclusion": "四门只过一门（搜索量）→ 不值得做",
+      "data": {
+        "volume": 14800,
+        "globalVolume": 128200,
+        "cpc": 0.5,
+        "kd": 35,
+        "indiaShare": 0.471,
+        "indiaVolume": 60500
+      }
+    }
+  },
+  "rules": {
+    "minVolume": 1000,
+    "minCpc": 0.5,
+    "highCpp": 45,
+    "coreMarketShare": 0.3,
+    "dedicatedThreshold": 0.4,
+    "maxKdGuard": 70
+  },
+  "intents": {
+    "commercial": "商业",
+    "transactional": "交易",
+    "informational": "信息",
+    "navigational": "导航"
+  },
+  "economies": [
+    {
+      "iso": "LU",
+      "zh": "卢森堡",
+      "en": "Luxembourg",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 152596,
+      "cpp": 100,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "SG",
+      "zh": "新加坡",
+      "en": "Singapore",
+      "tier": "T1",
+      "region": "东南亚",
+      "gdpPppPc": 144728,
+      "cpp": 94.8,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "IE",
+      "zh": "爱尔兰",
+      "en": "Ireland",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 139138,
+      "cpp": 91.2,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "QA",
+      "zh": "卡塔尔",
+      "en": "Qatar",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 113251,
+      "cpp": 74.2,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "NO",
+      "zh": "挪威",
+      "en": "Norway",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 107768,
+      "cpp": 70.6,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "CH",
+      "zh": "瑞士",
+      "en": "Switzerland",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 93940,
+      "cpp": 61.6,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "US",
+      "zh": "美国",
+      "en": "United States",
+      "tier": "T1",
+      "region": "北美",
+      "gdpPppPc": 82587,
+      "cpp": 54.1,
+      "tierLabel": "高净值",
+      "volume": 800600,
+      "keywords": 12
+    },
+    {
+      "iso": "IS",
+      "zh": "冰岛",
+      "en": "Iceland",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 82146,
+      "cpp": 53.8,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "NL",
+      "zh": "荷兰",
+      "en": "Netherlands",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 80392,
+      "cpp": 52.7,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "DK",
+      "zh": "丹麦",
+      "en": "Denmark",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 78554,
+      "cpp": 51.5,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "AE",
+      "zh": "阿联酋",
+      "en": "United Arab Emirates",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 78020,
+      "cpp": 51.1,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "DE",
+      "zh": "德国",
+      "en": "Germany",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 72872,
+      "cpp": 47.8,
+      "tierLabel": "高净值",
+      "volume": 89600,
+      "keywords": 5
+    },
+    {
+      "iso": "BE",
+      "zh": "比利时",
+      "en": "Belgium",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 72630,
+      "cpp": 47.6,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "AU",
+      "zh": "澳大利亚",
+      "en": "Australia",
+      "tier": "T1",
+      "region": "大洋洲",
+      "gdpPppPc": 72448,
+      "cpp": 47.5,
+      "tierLabel": "高净值",
+      "volume": 85200,
+      "keywords": 8
+    },
+    {
+      "iso": "AT",
+      "zh": "奥地利",
+      "en": "Austria",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 72287,
+      "cpp": 47.4,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "HK",
+      "zh": "中国香港",
+      "en": "Hong Kong SAR, China",
+      "tier": "T1",
+      "region": "东亚",
+      "gdpPppPc": 71519,
+      "cpp": 46.9,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "SA",
+      "zh": "沙特阿拉伯",
+      "en": "Saudi Arabia",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 71624,
+      "cpp": 46.9,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "SE",
+      "zh": "瑞典",
+      "en": "Sweden",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 68458,
+      "cpp": 44.9,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "MT",
+      "zh": "马耳他",
+      "en": "Malta",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 67125,
+      "cpp": 44,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "CA",
+      "zh": "加拿大",
+      "en": "Canada",
+      "tier": "T1",
+      "region": "北美",
+      "gdpPppPc": 64962,
+      "cpp": 42.6,
+      "tierLabel": "高净值",
+      "volume": 125000,
+      "keywords": 10
+    },
+    {
+      "iso": "FI",
+      "zh": "芬兰",
+      "en": "Finland",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 63404,
+      "cpp": 41.6,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "BH",
+      "zh": "巴林",
+      "en": "Bahrain",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 61668,
+      "cpp": 40.4,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "CY",
+      "zh": "塞浦路斯",
+      "en": "Cyprus",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 61176,
+      "cpp": 40.1,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "GB",
+      "zh": "英国",
+      "en": "United Kingdom",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 61102,
+      "cpp": 40,
+      "tierLabel": "高净值",
+      "volume": 202000,
+      "keywords": 12
+    },
+    {
+      "iso": "FR",
+      "zh": "法国",
+      "en": "France",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 60923,
+      "cpp": 39.9,
+      "tierLabel": "高净值",
+      "volume": 55000,
+      "keywords": 1
+    },
+    {
+      "iso": "IT",
+      "zh": "意大利",
+      "en": "Italy",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 60322,
+      "cpp": 39.5,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "KR",
+      "zh": "韩国",
+      "en": "Korea, Rep.",
+      "tier": "T1",
+      "region": "东亚",
+      "gdpPppPc": 57403,
+      "cpp": 37.6,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "SI",
+      "zh": "斯洛文尼亚",
+      "en": "Slovenia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 56211,
+      "cpp": 36.8,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "CZ",
+      "zh": "捷克",
+      "en": "Czechia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 56062,
+      "cpp": 36.7,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "ES",
+      "zh": "西班牙",
+      "en": "Spain",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 55606,
+      "cpp": 36.4,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "IL",
+      "zh": "以色列",
+      "en": "Israel",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 55301,
+      "cpp": 36.2,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "NZ",
+      "zh": "新西兰",
+      "en": "New Zealand",
+      "tier": "T1",
+      "region": "大洋洲",
+      "gdpPppPc": 54950,
+      "cpp": 36,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "LT",
+      "zh": "立陶宛",
+      "en": "Lithuania",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 53587,
+      "cpp": 35.1,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "KW",
+      "zh": "科威特",
+      "en": "Kuwait",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 53083,
+      "cpp": 34.8,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "JP",
+      "zh": "日本",
+      "en": "Japan",
+      "tier": "T1",
+      "region": "东亚",
+      "gdpPppPc": 52726,
+      "cpp": 34.6,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "EE",
+      "zh": "爱沙尼亚",
+      "en": "Estonia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 48599,
+      "cpp": 31.8,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "PL",
+      "zh": "波兰",
+      "en": "Poland",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 48473,
+      "cpp": 31.8,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "HR",
+      "zh": "克罗地亚",
+      "en": "Croatia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 48154,
+      "cpp": 31.6,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "PT",
+      "zh": "葡萄牙",
+      "en": "Portugal",
+      "tier": "T1",
+      "region": "欧洲",
+      "gdpPppPc": 47601,
+      "cpp": 31.2,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "SK",
+      "zh": "斯洛伐克",
+      "en": "Slovak Republic",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 45865,
+      "cpp": 30.1,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "RO",
+      "zh": "罗马尼亚",
+      "en": "Romania",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 45900,
+      "cpp": 30.1,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "RU",
+      "zh": "俄罗斯",
+      "en": "Russian Federation",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 44299,
+      "cpp": 29,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "HU",
+      "zh": "匈牙利",
+      "en": "Hungary",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 44052,
+      "cpp": 28.9,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "TR",
+      "zh": "土耳其",
+      "en": "Turkiye",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 43196,
+      "cpp": 28.3,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "GR",
+      "zh": "希腊",
+      "en": "Greece",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 42690,
+      "cpp": 28,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "LV",
+      "zh": "拉脱维亚",
+      "en": "Latvia",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 42615,
+      "cpp": 27.9,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "OM",
+      "zh": "阿曼",
+      "en": "Oman",
+      "tier": "T1",
+      "region": "中东",
+      "gdpPppPc": 41980,
+      "cpp": 27.5,
+      "tierLabel": "高净值",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "PA",
+      "zh": "巴拿马",
+      "en": "Panama",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 39848,
+      "cpp": 26.1,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "BG",
+      "zh": "保加利亚",
+      "en": "Bulgaria",
+      "tier": "T2",
+      "region": "欧洲",
+      "gdpPppPc": 36429,
+      "cpp": 23.9,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "MY",
+      "zh": "马来西亚",
+      "en": "Malaysia",
+      "tier": "T2",
+      "region": "东南亚",
+      "gdpPppPc": 36512,
+      "cpp": 23.9,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "UY",
+      "zh": "乌拉圭",
+      "en": "Uruguay",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 34546,
+      "cpp": 22.6,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "CL",
+      "zh": "智利",
+      "en": "Chile",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 33174,
+      "cpp": 21.7,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "BY",
+      "zh": "白俄罗斯",
+      "en": "Belarus",
+      "tier": "T3",
+      "region": "欧洲",
+      "gdpPppPc": 30860,
+      "cpp": 20.2,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "AR",
+      "zh": "阿根廷",
+      "en": "Argentina",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 30248,
+      "cpp": 19.8,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "RS",
+      "zh": "塞尔维亚",
+      "en": "Serbia",
+      "tier": "T3",
+      "region": "欧洲",
+      "gdpPppPc": 29779,
+      "cpp": 19.5,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "CR",
+      "zh": "哥斯达黎加",
+      "en": "Costa Rica",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 29248,
+      "cpp": 19.2,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "MX",
+      "zh": "墨西哥",
+      "en": "Mexico",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 25192,
+      "cpp": 16.5,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "CN",
+      "zh": "中国大陆",
+      "en": "China",
+      "tier": "T2",
+      "region": "东亚",
+      "gdpPppPc": 25200,
+      "cpp": 16.5,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "TH",
+      "zh": "泰国",
+      "en": "Thailand",
+      "tier": "T2",
+      "region": "东南亚",
+      "gdpPppPc": 23598,
+      "cpp": 15.5,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "BR",
+      "zh": "巴西",
+      "en": "Brazil",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 21193,
+      "cpp": 13.9,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "CO",
+      "zh": "哥伦比亚",
+      "en": "Colombia",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 21282,
+      "cpp": 13.9,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "EG",
+      "zh": "埃及",
+      "en": "Egypt, Arab Rep.",
+      "tier": "T2",
+      "region": "非洲",
+      "gdpPppPc": 18540,
+      "cpp": 12.1,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "UA",
+      "zh": "乌克兰",
+      "en": "Ukraine",
+      "tier": "T3",
+      "region": "欧洲",
+      "gdpPppPc": 17680,
+      "cpp": 11.6,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "PE",
+      "zh": "秘鲁",
+      "en": "Peru",
+      "tier": "T2",
+      "region": "拉美",
+      "gdpPppPc": 17042,
+      "cpp": 11.2,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "ZA",
+      "zh": "南非",
+      "en": "South Africa",
+      "tier": "T2",
+      "region": "非洲",
+      "gdpPppPc": 15857,
+      "cpp": 10.4,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "ID",
+      "zh": "印度尼西亚",
+      "en": "Indonesia",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 15428,
+      "cpp": 10.1,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "VN",
+      "zh": "越南",
+      "en": "Viet Nam",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 15034,
+      "cpp": 9.9,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "LK",
+      "zh": "斯里兰卡",
+      "en": "Sri Lanka",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 14512,
+      "cpp": 9.5,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "NA",
+      "zh": "纳米比亚",
+      "en": "Namibia",
+      "tier": "T2",
+      "region": "非洲",
+      "gdpPppPc": 11248,
+      "cpp": 7.4,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "PH",
+      "zh": "菲律宾",
+      "en": "Philippines",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 10995,
+      "cpp": 7.2,
+      "tierLabel": "走量",
+      "volume": 15600,
+      "keywords": 2
+    },
+    {
+      "iso": "MA",
+      "zh": "摩洛哥",
+      "en": "Morocco",
+      "tier": "T2",
+      "region": "非洲",
+      "gdpPppPc": 9916,
+      "cpp": 6.5,
+      "tierLabel": "成长",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "IN",
+      "zh": "印度",
+      "en": "India",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 9886,
+      "cpp": 6.5,
+      "tierLabel": "走量",
+      "volume": 884800,
+      "keywords": 11
+    },
+    {
+      "iso": "LA",
+      "zh": "老挝",
+      "en": "Lao PDR",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 9299,
+      "cpp": 6.1,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "BD",
+      "zh": "孟加拉国",
+      "en": "Bangladesh",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 9155,
+      "cpp": 6,
+      "tierLabel": "走量",
+      "volume": 8600,
+      "keywords": 2
+    },
+    {
+      "iso": "NG",
+      "zh": "尼日利亚",
+      "en": "Nigeria",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 8712,
+      "cpp": 5.7,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "GH",
+      "zh": "加纳",
+      "en": "Ghana",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 7563,
+      "cpp": 5,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "KH",
+      "zh": "柬埔寨",
+      "en": "Cambodia",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 7437,
+      "cpp": 4.9,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "KE",
+      "zh": "肯尼亚",
+      "en": "Kenya",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 6322,
+      "cpp": 4.1,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "PK",
+      "zh": "巴基斯坦",
+      "en": "Pakistan",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 6022,
+      "cpp": 3.9,
+      "tierLabel": "走量",
+      "volume": 7900,
+      "keywords": 2
+    },
+    {
+      "iso": "MM",
+      "zh": "缅甸",
+      "en": "Myanmar",
+      "tier": "T3",
+      "region": "东南亚",
+      "gdpPppPc": 5958,
+      "cpp": 3.9,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "NP",
+      "zh": "尼泊尔",
+      "en": "Nepal",
+      "tier": "T3",
+      "region": "南亚",
+      "gdpPppPc": 5400,
+      "cpp": 3.5,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "TZ",
+      "zh": "坦桑尼亚",
+      "en": "Tanzania",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 4022,
+      "cpp": 2.6,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "ET",
+      "zh": "埃塞俄比亚",
+      "en": "Ethiopia",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 3063,
+      "cpp": 2,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    },
+    {
+      "iso": "MZ",
+      "zh": "莫桑比克",
+      "en": "Mozambique",
+      "tier": "T3",
+      "region": "非洲",
+      "gdpPppPc": 1680,
+      "cpp": 1.1,
+      "tierLabel": "走量",
+      "volume": 0,
+      "keywords": 0
+    }
+  ],
+  "keywords": [
+    {
+      "id": "notion-habit-tracker-template",
+      "term": "notion habit tracker template",
+      "category": "效率模板",
+      "volume": 8800,
+      "globalVolume": 19600,
+      "intent": "transactional",
+      "cpc": 2.2,
+      "kd": 28,
+      "kdLabel": "简单",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 8500,
+          "share": 0.4337,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "OTHER",
+          "volume": 4000,
+          "share": 0.2041,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "GB",
+          "volume": 2100,
+          "share": 0.1071,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "CA",
+          "volume": 1500,
+          "share": 0.0765,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "IN",
+          "volume": 1400,
+          "share": 0.0714,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "AU",
+          "volume": 1200,
+          "share": 0.0612,
+          "zh": "澳大利亚",
+          "en": "Australia",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72448,
+          "cpp": 47.5
+        },
+        {
+          "iso": "DE",
+          "volume": 900,
+          "share": 0.0459,
+          "zh": "德国",
+          "en": "Germany",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72872,
+          "cpp": 47.8
+        }
+      ],
+      "serp": [
+        {
+          "site": "notion.so",
+          "type": "平台官方",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "gumroad.com",
+          "type": "模板站",
+          "dedicated": true
+        },
+        {
+          "site": "etsy.com",
+          "type": "平台内页",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "高意图模板词：付费意愿强，可在 Gumroad/Etsy 直接卖模板，KD 低。",
+      "intentLabel": "交易",
+      "regionTotal": 19600,
+      "weightedCpp": 36.8,
+      "coreMarketShare": 0.5408,
+      "dedicatedShare": 0.25,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "8,800 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": true,
+          "detail": "交易 · CPC $2.2",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": true,
+          "detail": "高价区占比 54% · 加权单价 36.8",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": false,
+          "detail": "SERP 专门站占比 25%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 3,
+      "score": 77,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 18,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 17,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 20,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 10.8,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 11.3,
+          "max": 15
+        }
+      ],
+      "verdict": "watch",
+      "verdictLabel": "可观察",
+      "reason": "未过: SERP 专门站占比 25%"
+    },
+    {
+      "id": "stl-converter-free",
+      "term": "stl converter free",
+      "category": "3D 打印",
+      "volume": 9600,
+      "globalVolume": 21400,
+      "intent": "transactional",
+      "cpc": 1.6,
+      "kd": 22,
+      "kdLabel": "简单",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 7400,
+          "share": 0.3458,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "OTHER",
+          "volume": 6300,
+          "share": 0.2944,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "IN",
+          "volume": 2000,
+          "share": 0.0935,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "GB",
+          "volume": 1900,
+          "share": 0.0888,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "CA",
+          "volume": 1500,
+          "share": 0.0701,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "AU",
+          "volume": 1200,
+          "share": 0.0561,
+          "zh": "澳大利亚",
+          "en": "Australia",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72448,
+          "cpp": 47.5
+        },
+        {
+          "iso": "DE",
+          "volume": 1100,
+          "share": 0.0514,
+          "zh": "德国",
+          "en": "Germany",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72872,
+          "cpp": 47.8
+        }
+      ],
+      "serp": [
+        {
+          "site": "adobe.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "autodesk.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "makexyz.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "3dprint.com",
+          "type": "垂直站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "低成本转化工具：美国占 35%，KD 22，CPC $1.6，SEO + 免费增值订阅都成立。",
+      "intentLabel": "交易",
+      "regionTotal": 21400,
+      "weightedCpp": 31.3,
+      "coreMarketShare": 0.4533,
+      "dedicatedShare": 0.4,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "9,600 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": true,
+          "detail": "交易 · CPC $1.6",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": true,
+          "detail": "高价区占比 45% · 加权单价 31.3",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": true,
+          "detail": "SERP 专门站占比 40%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 4,
+      "score": 74.2,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 18.2,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 15.3,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 20,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 11.7,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 9,
+          "max": 15
+        }
+      ],
+      "verdict": "worth",
+      "verdictLabel": "值得做",
+      "reason": "四门全过: 量、钱、地区、竞争面都成立，建议优先验证。"
+    },
+    {
+      "id": "e-bike-cargo-carrier",
+      "term": "e-bike cargo carrier",
+      "category": "户外选品",
+      "volume": 4200,
+      "globalVolume": 8600,
+      "intent": "transactional",
+      "cpc": 2.8,
+      "kd": 24,
+      "kdLabel": "简单",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 5200,
+          "share": 0.6047,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "CA",
+          "volume": 1000,
+          "share": 0.1163,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "OTHER",
+          "volume": 1000,
+          "share": 0.1163,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "GB",
+          "volume": 800,
+          "share": 0.093,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "DE",
+          "volume": 600,
+          "share": 0.0698,
+          "zh": "德国",
+          "en": "Germany",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72872,
+          "cpp": 47.8
+        }
+      ],
+      "serp": [
+        {
+          "site": "buyersproducts.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "radpowerbikes.com",
+          "type": "垂直品牌站",
+          "dedicated": true
+        },
+        {
+          "site": "ebikeshop.io",
+          "type": "垂直站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "小而美的利基：KD 24、CPC $2.8，美国占 60%，买家意图明确。",
+      "intentLabel": "交易",
+      "regionTotal": 8600,
+      "weightedCpp": 44.8,
+      "coreMarketShare": 0.6744,
+      "dedicatedShare": 0.5,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "4,200 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": true,
+          "detail": "交易 · CPC $2.8",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": true,
+          "detail": "高价区占比 67% · 加权单价 44.8",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": true,
+          "detail": "SERP 专门站占比 50%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 4,
+      "score": 73.7,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 16.5,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 18.2,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 20,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 11.4,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 7.5,
+          "max": 15
+        }
+      ],
+      "verdict": "worth",
+      "verdictLabel": "值得做",
+      "reason": "四门全过: 量、钱、地区、竞争面都成立，建议优先验证。"
+    },
+    {
+      "id": "bmr-calculator",
+      "term": "bmr calculator",
+      "category": "健康工具",
+      "volume": 135000,
+      "globalVolume": 240000,
+      "intent": "transactional",
+      "cpc": 1.2,
+      "kd": 58,
+      "kdLabel": "困难",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 80000,
+          "share": 0.3333,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "OTHER",
+          "volume": 80000,
+          "share": 0.3333,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "IN",
+          "volume": 23000,
+          "share": 0.0958,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "GB",
+          "volume": 20000,
+          "share": 0.0833,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "CA",
+          "volume": 15000,
+          "share": 0.0625,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "AU",
+          "volume": 12000,
+          "share": 0.05,
+          "zh": "澳大利亚",
+          "en": "Australia",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72448,
+          "cpp": 47.5
+        },
+        {
+          "iso": "DE",
+          "volume": 10000,
+          "share": 0.0417,
+          "zh": "德国",
+          "en": "Germany",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72872,
+          "cpp": 47.8
+        }
+      ],
+      "serp": [
+        {
+          "site": "hubspot.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "mayoclinic.org",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "calculator.net",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "amazon.com",
+          "type": "平台内页",
+          "dedicated": false
+        },
+        {
+          "site": "omni-calculator.app",
+          "type": "垂直工具站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "量大、CPC 中等，但 KD 58 偏难；适合有内容积累的工具站长线做。",
+      "intentLabel": "交易",
+      "regionTotal": 240000,
+      "weightedCpp": 29.4,
+      "coreMarketShare": 0.425,
+      "dedicatedShare": 0.4,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "135,000 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": true,
+          "detail": "交易 · CPC $1.2",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": true,
+          "detail": "高价区占比 43% · 加权单价 29.4",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": true,
+          "detail": "SERP 专门站占比 40%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 4,
+      "score": 72.6,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 23.4,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 13.9,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 20,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 6.3,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 9,
+          "max": 15
+        }
+      ],
+      "verdict": "worth",
+      "verdictLabel": "值得做",
+      "reason": "四门全过: 量、钱、地区、竞争面都成立，建议优先验证。"
+    },
+    {
+      "id": "resume-builder-free",
+      "term": "resume builder free",
+      "category": "求职",
+      "volume": 74000,
+      "globalVolume": 165000,
+      "intent": "commercial",
+      "cpc": 4.5,
+      "kd": 88,
+      "kdLabel": "非常难",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 90000,
+          "share": 0.5455,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "IN",
+          "volume": 20000,
+          "share": 0.1212,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "GB",
+          "volume": 18000,
+          "share": 0.1091,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "OTHER",
+          "volume": 16000,
+          "share": 0.097,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "CA",
+          "volume": 12000,
+          "share": 0.0727,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "AU",
+          "volume": 9000,
+          "share": 0.0545,
+          "zh": "澳大利亚",
+          "en": "Australia",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72448,
+          "cpp": 47.5
+        }
+      ],
+      "serp": [
+        {
+          "site": "notion.so",
+          "type": "平台官方",
+          "dedicated": false
+        },
+        {
+          "site": "canva.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "zety.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "indeed.com",
+          "type": "平台内页",
+          "dedicated": false
+        },
+        {
+          "site": "resume.io",
+          "type": "垂直工具站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "意图与 CPC 都很高，但 KD 88、头部是垂直巨头，新站性价比低。",
+      "intentLabel": "商业",
+      "regionTotal": 165000,
+      "weightedCpp": 40.4,
+      "coreMarketShare": 0.6,
+      "dedicatedShare": 0.4,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "74,000 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": true,
+          "detail": "商业 · CPC $4.5",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": true,
+          "detail": "高价区占比 60% · 加权单价 40.4",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": true,
+          "detail": "SERP 专门站占比 40%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 4,
+      "score": 71.8,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 22.2,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 20.7,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 18,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 1.8,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 9,
+          "max": 15
+        }
+      ],
+      "verdict": "worth",
+      "verdictLabel": "值得做",
+      "reason": "四门全过: 量、钱、地区、竞争面都成立，建议优先验证。"
+    },
+    {
+      "id": "credit-score-chart",
+      "term": "credit score chart",
+      "category": "金融",
+      "volume": 35000,
+      "globalVolume": 52000,
+      "intent": "informational",
+      "cpc": 3.2,
+      "kd": 42,
+      "kdLabel": "可能",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 40000,
+          "share": 0.7692,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "GB",
+          "volume": 4000,
+          "share": 0.0769,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "CA",
+          "volume": 3000,
+          "share": 0.0577,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "OTHER",
+          "volume": 3000,
+          "share": 0.0577,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "IN",
+          "volume": 2000,
+          "share": 0.0385,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        }
+      ],
+      "serp": [
+        {
+          "site": "cibil.com",
+          "type": "官方/行业",
+          "dedicated": false
+        },
+        {
+          "site": "statista.com",
+          "type": "数据站",
+          "dedicated": false
+        },
+        {
+          "site": "hubspot.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "wikipedia.org",
+          "type": "百科",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "美国占 77%、CPC $3.2 的金融词；信息意图但商业价值高，可用交互式计算器切入。",
+      "intentLabel": "信息",
+      "regionTotal": 52000,
+      "weightedCpp": 47.5,
+      "coreMarketShare": 0.7692,
+      "dedicatedShare": 0,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "35,000 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": false,
+          "detail": "信息 · CPC $3.2",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": true,
+          "detail": "高价区占比 77% · 加权单价 47.5",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": false,
+          "detail": "SERP 专门站占比 0%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 2,
+      "score": 71.4,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 20.7,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 18.9,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 8,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 8.7,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 15,
+          "max": 15
+        }
+      ],
+      "verdict": "not_worth",
+      "verdictLabel": "不值得做",
+      "reason": "未过: 信息 · CPC $3.2 ; SERP 专门站占比 0%"
+    },
+    {
+      "id": "cursive-name-generator",
+      "term": "cursive name generator",
+      "category": "娱乐工具",
+      "volume": 6500,
+      "globalVolume": 14000,
+      "intent": "transactional",
+      "cpc": 0.9,
+      "kd": 12,
+      "kdLabel": "非常简单",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 6200,
+          "share": 0.4429,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "OTHER",
+          "volume": 3700,
+          "share": 0.2643,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "GB",
+          "volume": 1400,
+          "share": 0.1,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "CA",
+          "volume": 1000,
+          "share": 0.0714,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "IN",
+          "volume": 900,
+          "share": 0.0643,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "AU",
+          "volume": 800,
+          "share": 0.0571,
+          "zh": "澳大利亚",
+          "en": "Australia",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72448,
+          "cpp": 47.5
+        }
+      ],
+      "serp": [
+        {
+          "site": "fontgen.io",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "pinterest.com",
+          "type": "平台内页",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "fontsaddict.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "蓝海小词：KD 12，美国占 44%，工具使用即付费，适合新站快速验证。",
+      "intentLabel": "交易",
+      "regionTotal": 14000,
+      "weightedCpp": 34.4,
+      "coreMarketShare": 0.5,
+      "dedicatedShare": 0.5,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "6,500 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": true,
+          "detail": "交易 · CPC $0.9",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": true,
+          "detail": "高价区占比 50% · 加权单价 34.4",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": true,
+          "detail": "SERP 专门站占比 50%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 4,
+      "score": 70.6,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 17.4,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 12.5,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 20,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 13.2,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 7.5,
+          "max": 15
+        }
+      ],
+      "verdict": "worth",
+      "verdictLabel": "值得做",
+      "reason": "四门全过: 量、钱、地区、竞争面都成立，建议优先验证。"
+    },
+    {
+      "id": "pdf-to-word",
+      "term": "pdf to word",
+      "category": "文件工具",
+      "volume": 1100000,
+      "globalVolume": 3300000,
+      "intent": "transactional",
+      "cpc": 1.8,
+      "kd": 92,
+      "kdLabel": "非常难",
+      "regions": [
+        {
+          "iso": "OTHER",
+          "volume": 2000000,
+          "share": 0.5984,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "IN",
+          "volume": 660000,
+          "share": 0.1975,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "US",
+          "volume": 330000,
+          "share": 0.0987,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "GB",
+          "volume": 110000,
+          "share": 0.0329,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "DE",
+          "volume": 77000,
+          "share": 0.023,
+          "zh": "德国",
+          "en": "Germany",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72872,
+          "cpp": 47.8
+        },
+        {
+          "iso": "CA",
+          "volume": 66000,
+          "share": 0.0197,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "FR",
+          "volume": 55000,
+          "share": 0.0165,
+          "zh": "法国",
+          "en": "France",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 60923,
+          "cpp": 39.9
+        },
+        {
+          "iso": "AU",
+          "volume": 44000,
+          "share": 0.0132,
+          "zh": "澳大利亚",
+          "en": "Australia",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72448,
+          "cpp": 47.5
+        }
+      ],
+      "serp": [
+        {
+          "site": "adobe.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "smallpdf.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "ilovepdf.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "canva.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "pdf2go.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        }
+      ],
+      "adsAvailable": true,
+      "notes": "巨型红海：KD 92，首页被巨头工具站占满，新站很难排上去。",
+      "intentLabel": "交易",
+      "regionTotal": 3342000,
+      "weightedCpp": 11.8,
+      "coreMarketShare": 0.1349,
+      "dedicatedShare": 0.6,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "1,100,000 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": true,
+          "detail": "交易 · CPC $1.8",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": false,
+          "detail": "高价区占比 13% · 加权单价 11.8",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": true,
+          "detail": "SERP 专门站占比 60%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 3,
+      "score": 68.1,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 25,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 15.9,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 20,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 1.2,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 6,
+          "max": 15
+        }
+      ],
+      "verdict": "watch",
+      "verdictLabel": "可观察",
+      "reason": "未过: 高价区占比 13% · 加权单价 11.8"
+    },
+    {
+      "id": "youtube-banner-size",
+      "term": "youtube banner size",
+      "category": "设计工具",
+      "volume": 14800,
+      "globalVolume": 128200,
+      "intent": "informational",
+      "cpc": 0.5,
+      "kd": 35,
+      "kdLabel": "可能",
+      "regions": [
+        {
+          "iso": "IN",
+          "volume": 60500,
+          "share": 0.4719,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "OTHER",
+          "volume": 33700,
+          "share": 0.2629,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "US",
+          "volume": 14800,
+          "share": 0.1154,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "BD",
+          "volume": 6600,
+          "share": 0.0515,
+          "zh": "孟加拉国",
+          "en": "Bangladesh",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9155,
+          "cpp": 6
+        },
+        {
+          "iso": "PK",
+          "volume": 5400,
+          "share": 0.0421,
+          "zh": "巴基斯坦",
+          "en": "Pakistan",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 6022,
+          "cpp": 3.9
+        },
+        {
+          "iso": "PH",
+          "volume": 3600,
+          "share": 0.0281,
+          "zh": "菲律宾",
+          "en": "Philippines",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 10995,
+          "cpp": 7.2
+        },
+        {
+          "iso": "GB",
+          "volume": 3600,
+          "share": 0.0281,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        }
+      ],
+      "serp": [
+        {
+          "site": "pi7.org",
+          "type": "工具页",
+          "dedicated": true
+        },
+        {
+          "site": "canva.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "adobe.com",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "youtube.com",
+          "type": "平台官方",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": false,
+      "notes": "原文示范词：搜索量过线，但 47% 在印度、信息意图 + CPC $0.50、SERP 只有大站内页。",
+      "intentLabel": "信息",
+      "regionTotal": 128200,
+      "weightedCpp": 11.4,
+      "coreMarketShare": 0.1154,
+      "dedicatedShare": 0.2,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "14,800 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": false,
+          "detail": "信息 · CPC $0.5",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": false,
+          "detail": "高价区占比 12% · 加权单价 11.4",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": false,
+          "detail": "SERP 专门站占比 20%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 1,
+      "score": 58.5,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 19,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 9.7,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 8,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 9.8,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 12,
+          "max": 15
+        }
+      ],
+      "verdict": "not_worth",
+      "verdictLabel": "不值得做",
+      "reason": "未过: 信息 · CPC $0.5 ; 高价区占比 12% · 加权单价 11.4 ; SERP 专门站占比 20%"
+    },
+    {
+      "id": "tax-refund-status",
+      "term": "tax refund status",
+      "category": "政务",
+      "volume": 180000,
+      "globalVolume": 260000,
+      "intent": "navigational",
+      "cpc": 1.5,
+      "kd": 70,
+      "kdLabel": "困难",
+      "regions": [
+        {
+          "iso": "US",
+          "volume": 180000,
+          "share": 0.6923,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "GB",
+          "volume": 25000,
+          "share": 0.0962,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "OTHER",
+          "volume": 18000,
+          "share": 0.0692,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "CA",
+          "volume": 15000,
+          "share": 0.0577,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "IN",
+          "volume": 12000,
+          "share": 0.0462,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "AU",
+          "volume": 10000,
+          "share": 0.0385,
+          "zh": "澳大利亚",
+          "en": "Australia",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72448,
+          "cpp": 47.5
+        }
+      ],
+      "serp": [
+        {
+          "site": "irs.gov",
+          "type": "官方",
+          "dedicated": true
+        },
+        {
+          "site": "sba.gov",
+          "type": "大站内页",
+          "dedicated": false
+        },
+        {
+          "site": "thomsonreuters.com",
+          "type": "大站内页",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": false,
+      "notes": "导航意图指向官方渠道，用户只查进度，第三方站接不住转化。",
+      "intentLabel": "导航",
+      "regionTotal": 260000,
+      "weightedCpp": 46,
+      "coreMarketShare": 0.7308,
+      "dedicatedShare": 0.33,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "180,000 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": false,
+          "detail": "导航 · CPC $1.5",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": true,
+          "detail": "高价区占比 73% · 加权单价 46",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": false,
+          "detail": "SERP 专门站占比 33%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 2,
+      "score": 57.6,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 24,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 15,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 4,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 4.5,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 10,
+          "max": 15
+        }
+      ],
+      "verdict": "not_worth",
+      "verdictLabel": "不值得做",
+      "reason": "未过: 导航 · CPC $1.5 ; SERP 专门站占比 33%"
+    },
+    {
+      "id": "indian-visa-photo-size",
+      "term": "indian visa photo size",
+      "category": "证件照",
+      "volume": 15500,
+      "globalVolume": 90000,
+      "intent": "informational",
+      "cpc": 0.25,
+      "kd": 18,
+      "kdLabel": "简单",
+      "regions": [
+        {
+          "iso": "IN",
+          "volume": 58000,
+          "share": 0.6197,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "OTHER",
+          "volume": 21400,
+          "share": 0.2286,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "US",
+          "volume": 6500,
+          "share": 0.0694,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "GB",
+          "volume": 3200,
+          "share": 0.0342,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "PK",
+          "volume": 2500,
+          "share": 0.0267,
+          "zh": "巴基斯坦",
+          "en": "Pakistan",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 6022,
+          "cpp": 3.9
+        },
+        {
+          "iso": "BD",
+          "volume": 2000,
+          "share": 0.0214,
+          "zh": "孟加拉国",
+          "en": "Bangladesh",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9155,
+          "cpp": 6
+        }
+      ],
+      "serp": [
+        {
+          "site": "visafoto.com",
+          "type": "垂直工具站",
+          "dedicated": true
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "wikipedia.org",
+          "type": "百科",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": false,
+      "notes": "典型低价区+低 CPC：流量大但单价极低，主要搜索在印度，变现困难。",
+      "intentLabel": "信息",
+      "regionTotal": 93600,
+      "weightedCpp": 9.6,
+      "coreMarketShare": 0.0694,
+      "dedicatedShare": 0.33,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "15,500 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": false,
+          "detail": "信息 · CPC $0.25",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": false,
+          "detail": "高价区占比 7% · 加权单价 9.6",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": false,
+          "detail": "SERP 专门站占比 33%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 1,
+      "score": 56.3,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 19.1,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 6.8,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 8,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 12.3,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 10,
+          "max": 15
+        }
+      ],
+      "verdict": "not_worth",
+      "verdictLabel": "不值得做",
+      "reason": "未过: 信息 · CPC $0.25 ; 高价区占比 7% · 加权单价 9.6 ; SERP 专门站占比 33%"
+    },
+    {
+      "id": "zodiac-compatibility",
+      "term": "zodiac compatibility",
+      "category": "娱乐内容",
+      "volume": 48000,
+      "globalVolume": 185000,
+      "intent": "informational",
+      "cpc": 0.18,
+      "kd": 46,
+      "kdLabel": "可能",
+      "regions": [
+        {
+          "iso": "OTHER",
+          "volume": 68000,
+          "share": 0.3676,
+          "zh": "其他国家",
+          "en": "Other",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": null,
+          "cpp": 1
+        },
+        {
+          "iso": "IN",
+          "volume": 45000,
+          "share": 0.2432,
+          "zh": "印度",
+          "en": "India",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 9886,
+          "cpp": 6.5
+        },
+        {
+          "iso": "US",
+          "volume": 32000,
+          "share": 0.173,
+          "zh": "美国",
+          "en": "United States",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 82587,
+          "cpp": 54.1
+        },
+        {
+          "iso": "GB",
+          "volume": 12000,
+          "share": 0.0649,
+          "zh": "英国",
+          "en": "United Kingdom",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 61102,
+          "cpp": 40
+        },
+        {
+          "iso": "PH",
+          "volume": 12000,
+          "share": 0.0649,
+          "zh": "菲律宾",
+          "en": "Philippines",
+          "tier": "T3",
+          "tierLabel": "走量",
+          "gdp": 10995,
+          "cpp": 7.2
+        },
+        {
+          "iso": "CA",
+          "volume": 9000,
+          "share": 0.0486,
+          "zh": "加拿大",
+          "en": "Canada",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 64962,
+          "cpp": 42.6
+        },
+        {
+          "iso": "AU",
+          "volume": 7000,
+          "share": 0.0378,
+          "zh": "澳大利亚",
+          "en": "Australia",
+          "tier": "T1",
+          "tierLabel": "高净值",
+          "gdp": 72448,
+          "cpp": 47.5
+        }
+      ],
+      "serp": [
+        {
+          "site": "co-star.com",
+          "type": "垂直站",
+          "dedicated": true
+        },
+        {
+          "site": "reddit.com",
+          "type": "社区",
+          "dedicated": false
+        },
+        {
+          "site": "wikipedia.org",
+          "type": "百科",
+          "dedicated": false
+        }
+      ],
+      "adsAvailable": false,
+      "notes": "娱乐流量：量大、美国占比高，但 CPC $0.18，只能靠展示广告，靠量滚动。",
+      "intentLabel": "信息",
+      "regionTotal": 185000,
+      "weightedCpp": 18.2,
+      "coreMarketShare": 0.2108,
+      "dedicatedShare": 0.33,
+      "gates": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "pass": true,
+          "detail": "48,000 / 月",
+          "rule": "≥ 1,000 / 月"
+        },
+        {
+          "key": "intent_cpc",
+          "label": "意图 & CPC",
+          "pass": false,
+          "detail": "信息 · CPC $0.18",
+          "rule": "非信息/导航 且 CPC ≥ $0.5"
+        },
+        {
+          "key": "geo",
+          "label": "流量地区",
+          "pass": false,
+          "detail": "高价区占比 21% · 加权单价 18.2",
+          "rule": "高价区(CPP≥45)占比 ≥ 30%"
+        },
+        {
+          "key": "serp",
+          "label": "有无专门站",
+          "pass": false,
+          "detail": "SERP 专门站占比 33%",
+          "rule": "SERP 前十中专门站占比 ≥ 40%"
+        }
+      ],
+      "gatesPassed": 1,
+      "score": 53.1,
+      "dims": [
+        {
+          "key": "volume",
+          "label": "搜索量",
+          "score": 21.4,
+          "max": 25
+        },
+        {
+          "key": "cpc",
+          "label": "流量单价",
+          "score": 5.6,
+          "max": 25
+        },
+        {
+          "key": "intent",
+          "label": "意图质量",
+          "score": 8,
+          "max": 20
+        },
+        {
+          "key": "kd",
+          "label": "难度",
+          "score": 8.1,
+          "max": 15
+        },
+        {
+          "key": "comp",
+          "label": "竞争信号",
+          "score": 10,
+          "max": 15
+        }
+      ],
+      "verdict": "not_worth",
+      "verdictLabel": "不值得做",
+      "reason": "未过: 信息 · CPC $0.18 ; 高价区占比 21% · 加权单价 18.2 ; SERP 专门站占比 33%"
+    }
+  ]
+}
